@@ -10,7 +10,7 @@ import "../access-controll/AccessControlledV8.sol";
 
 /**
  * @title PythOracle
- * @author lendland
+ * @author Venus
  * @notice PythOracle contract reads prices from actual Pyth oracle contract which accepts, verifies and stores
  * the updated prices from external sources
  */
